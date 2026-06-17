@@ -1,5 +1,8 @@
-const JSON_BIN_BASE_URL = "https://api.jsonbin.io/v3";
-const JSON_BIN_ID = "REPLACE_WITH_YOUR_JSON_BIN_ID";
+// const JSON_BIN_BASE_URL = "https://api.jsonbin.io/v3";
+// before executing the app, make sure the endpoint is pointing to the correct proxy/backend server
+const JSON_BIN_BASE_URL = "https://vigilant-enigma-vp5655vwxw5f747-3001.app.github.dev";
+// before uploading to github, make sure to replace with rubbish information
+const JSON_BIN_ID = "REPLACE_WITH_YOUR_PRIVATE_JSON_BIN_ID"; 
 
 let books = [];
 
